@@ -18,5 +18,3 @@ env/
 .DS_Store
 Thumbs.db
 
-# Data files (commit only example/sample data if needed)
-*.db
